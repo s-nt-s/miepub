@@ -789,7 +789,7 @@ for html in xhtml:
                     sup.string = M.parse_note("[" + str(count) + "]")
                     if a.previous_sibling is None:
                         raise Exception(str(a)+" previous_sibling = None")
-                    if len(a.previous_sibling.string) > 0 and len(a.previous_sibling.strip()) == 0:
+                    if len(a.previous_sibling.string) > 0 and len(a.previous_sibling.string.strip()) == 0:
                         a.previous_sibling.extract()
                     count = count + 1
             else:
